@@ -10,6 +10,8 @@ class ChatAppBar extends StatelessWidget implements PreferredSizeWidget {
   @override
   Widget build(BuildContext context) {
     return AppBar(
+      backgroundColor: Colors.white,
+      surfaceTintColor: Colors.transparent,
       leading: Padding(
         padding: EdgeInsets.all(8),
         child: CircleAvatar(
